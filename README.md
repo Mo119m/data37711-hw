@@ -10,4 +10,4 @@ For grading: everything is in hw3.ipynb (handwritten 1 and 2(a)(b) photos near t
 
 hw4: Homework 4
 
-For grading: everything is in hw4.ipynb (handwritten 1 and 2(a)(b) photo near the top, then code, outputs, and answers for 2(c) and 2(d)). If anything doesn't display well, hw4.pdf is the same notebook as a PDF. The data is downloaded inside the notebook (same LaLonde data as the course tutorial).
+For grading: everything is in hw4.ipynb (handwritten 1 and 2(a)(b) photo near the top, then code, outputs, and answers for 2(c) and 2(d); cells marked "from course notebook" are copied unchanged from vveitch/causality-tutorials). If anything doesn't display well, hw4.pdf is the same notebook as a PDF. The data is downloaded inside the notebook (same LaLonde data as the course tutorial).
