@@ -7,3 +7,7 @@ For grading: everything is in hw2.ipynb (code, outputs, answers, and the handwri
 hw3: Homework 3
 
 For grading: everything is in hw3.ipynb (handwritten 1 and 2(a)(b) photos near the top, then code, outputs, and answers for 2(c) and 3). If anything doesn't display well, hw3.pdf is the same notebook as a PDF. The rest is data to rerun the notebook.
+
+hw4: Homework 4
+
+For grading: everything is in hw4.ipynb (handwritten 1 and 2(a)(b) photo near the top, then code, outputs, and answers for 2(c) and 2(d)). If anything doesn't display well, hw4.pdf is the same notebook as a PDF. The data is downloaded inside the notebook (same LaLonde data as the course tutorial).
